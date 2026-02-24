@@ -11,5 +11,5 @@ This project showcases is a settings page that could be found on a social media 
 
 
 ## AI Use
-AI was used to generate examples of certain composables in use, explanations of parameters, and industry conventions with them. AI was also used to explain why certain orderings on Modifiers wouldn't create the desired effect.
+AI was used to generate examples of certain composables in use, explanations of parameters, and industry conventions with them. AI was also used to explain why certain orderings on Modifiers wouldn't create the desired effect and for debugging why FlowRow was causing rendering errors.
 
